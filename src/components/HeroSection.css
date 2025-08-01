@@ -1,0 +1,75 @@
+/* CarouselSection.css */
+
+.trending-carousel-container {
+    border-radius: 16px;
+    overflow: hidden;
+    margin: 1rem auto;
+    padding: 0 2rem; /* ⬅️ Adds horizontal gap */
+    max-width: 100%;
+    position: relative;
+  }
+  
+  .trending-img {
+    height: 240px;
+    object-fit: cover;
+    width: 100%;
+    filter: brightness(100%);
+    border-radius: 16px;
+  }
+  
+  .custom-caption {
+    position: absolute;
+    bottom: 40px;
+    left: 40px;
+    color: white;
+  }
+  
+  .trending-label {
+    color: #f15a24;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+  }
+  
+  .custom-caption h3 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+  }
+  
+  .custom-caption .author {
+    font-size: 0.9rem;
+    color: #e0e0e0;
+  }
+  
+  .custom-arrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 45px;
+    border: 2px solid white;
+    border-radius: 50%;
+    color: white;
+    background-color: transparent;
+    font-size: 1.5rem;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+  }
+  
+  .custom-arrow:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+  }
+  
+  .prev-arrow {
+    position: absolute;
+    left: 50%;
+    bottom: 30px;
+    transform: translateX(-100%);
+  }
+  
+  .next-arrow {
+    position: absolute;
+    right: 50%;
+    bottom: 30px;
+    transform: translateX(100%);
+  }
+  

@@ -1,0 +1,36 @@
+/* Signup.css */
+
+/* Ensures full height and centers content */
+.min-vh-100 {
+    min-height: 100vh !important;
+  }
+  
+  /* Centers the signup card with nice spacing and shadow */
+  .signup-card {
+    width: 100%;
+    max-width: 420px;
+    border-radius: 12px;
+    background-color: #ffffff;
+    padding: 1.5rem;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.05);
+    border: none;
+  }
+  
+  
+  /* Optional: add a logo size control */
+  .login-logo {
+    max-height: 50px;
+  }
+  
+  /* Style the OR separator line */
+  .position-relative hr {
+    border: none;
+    border-top: 1px solid #dee2e6;
+    margin: 1.5rem 0;
+  }
+  
+  .position-absolute {
+    font-size: 0.875rem;
+    color: #6c757d;
+  }
+  

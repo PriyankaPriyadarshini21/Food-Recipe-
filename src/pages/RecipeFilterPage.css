@@ -1,0 +1,115 @@
+.recipe-card {
+  transition: transform 0.2s ease-in-out;
+}
+
+.recipe-card:hover {
+  transform: translateY(-5px);
+}
+
+.like-button {
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.like-button:hover {
+  transform: scale(1.05);
+}
+
+.like-button.animate-like {
+  animation: likeAnimation 0.5s ease;
+}
+
+@keyframes likeAnimation {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.2);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.like-count {
+  transition: all 0.3s ease;
+}
+
+.like-button:hover .like-count {
+  transform: scale(1.1);
+}
+
+.comment-button {
+  transition: all 0.3s ease;
+}
+
+.comment-button:hover {
+  transform: scale(1.05);
+}
+
+.comment-count {
+  transition: all 0.3s ease;
+}
+
+.comment-button:hover .comment-count {
+  transform: scale(1.1);
+}
+
+.comment-item {
+  transition: background-color 0.2s ease;
+}
+
+.comment-item:hover {
+  background-color: #f8f9fa;
+}
+
+.comment-item img {
+  transition: transform 0.2s ease;
+}
+
+.comment-item:hover img {
+  transform: scale(1.1);
+}
+
+/* Modal animations */
+.modal.fade .modal-dialog {
+  transform: scale(0.8);
+  transition: transform 0.3s ease-in-out;
+}
+
+.modal.show .modal-dialog {
+  transform: scale(1);
+}
+
+/* Button hover effects */
+.btn-outline-danger:hover,
+.btn-outline-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Badge animations */
+.badge {
+  transition: all 0.3s ease;
+}
+
+.badge:hover {
+  transform: scale(1.1);
+}
+
+/* Edit and delete button hover effects */
+.btn-link {
+  transition: all 0.2s ease;
+}
+
+.btn-link:hover {
+  transform: scale(1.2);
+}
+
+/* Comment textarea focus effect */
+.form-control:focus {
+  box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+  transform: translateY(-1px);
+  transition: all 0.2s ease;
+} 

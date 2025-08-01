@@ -1,0 +1,47 @@
+/* Login.css */
+
+/* Full height and vertical centering */
+.min-vh-100 {
+    min-height: 100vh !important;
+  }
+  
+  /* Card styling for responsiveness and elegance */
+  .login-card {
+    width: 100%;
+    max-width: 420px;
+    padding: 1.5rem;
+    border-radius: 12px;
+    border: none;
+    background-color: #ffffff;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.05);
+  }
+  
+  /* Logo size control */
+  .login-logo {
+    max-height: 50px;
+    margin-bottom: 1rem;
+  }
+  
+  /* Divider between form and social login */
+  .divider-with-text {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    position: relative;
+  }
+  
+  .divider-with-text hr {
+    flex: 1;
+    border: none;
+    border-top: 1px solid #ccc;
+  }
+  
+  .divider-with-text span {
+    margin: 0 10px;
+    font-size: 0.875rem;
+    color: #6c757d;
+    background-color: #fff;
+    padding: 0 0.5rem;
+    z-index: 1;
+  }
+  
